@@ -1,14 +1,4 @@
 {
-  "i18n": {
-    "en-us": "English",
-    "de-de": "Deutsch",
-    "pl-pl": "Polski",
-    "fr-fr": "Français",
-    "ru-ru": "Pусский",
-    "tr-tr": "Türkçe",
-    "es-es": "Español",
-    "it-it": "Italiano"
-  },
   "landingPage": {
     "page_title": "solve-this",
     "page_description": "İhtiyaç duyulanı çözüyoruz.",
@@ -29,7 +19,7 @@
     "hero.stat_tokens_daily": "Günlük Olarak İşlenen Tokenlar",
     "hero.stat_uptime": "Çalışma Süresi SLA'sı",
     "hero.stat_latency": "Ortalama Çıkarım Gecikmesi",
-    "services.badge": "İnşa Ettiklerimiz",
+    "services.badge": "Ne İnşa Ediyoruz",
     "services.heading": "Yapay Zeka Hizmetleri,",
     "services.heading_highlight": "Üretime Hazır",
     "services.description": "Mimariden devreye almaya kadar uçtan uca yapay zeka mühendisliği.",
@@ -54,7 +44,7 @@
     "expertise.why_production": "Üretime öncelik veren düşünce tarzı — oyuncak demosu yok",
     "expertise.why_onprem": "Şirket içi dağıtım ve veri egemenliği seçenekleri",
     "expertise.why_delivery": "Tipik teslim süresi: Maç başlangıcından itibaren 4-8 hafta",
-    "expertise.why_senior": "Projenizde sadece kıdemli mühendisler yer alabilir; stajyer mühendislere yer verilmeyecektir.",
+    "expertise.why_senior": "Projenizde sadece kıdemli mühendisler yer alacak; stajyer mühendislere yer verilmeyecek.",
     "expertise.skill_transformer": "Transformatör Mimarisi",
     "expertise.skill_prompt": "Hızlı Mühendislik",
     "expertise.skill_vector": "Vektör Veritabanları",
@@ -120,5 +110,15 @@
     "projects.cta_github": "#ERROR!",
     "projects.cta_live": "#ERROR!",
     "projects.empty": "#ERROR!"
+  },
+  "i18n": {
+    "en-us": "English",
+    "de-de": "Deutsch",
+    "pl-pl": "Polski",
+    "fr-fr": "Français",
+    "ru-ru": "Pусский",
+    "tr-tr": "Türkçe",
+    "es-es": "Español",
+    "it-it": "Italiano"
   }
 }

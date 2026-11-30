@@ -1,14 +1,4 @@
 {
-  "i18n": {
-    "en-us": "English",
-    "de-de": "Deutsch",
-    "pl-pl": "Polski",
-    "fr-fr": "Français",
-    "ru-ru": "Pусский",
-    "tr-tr": "Türkçe",
-    "es-es": "Español",
-    "it-it": "Italiano"
-  },
   "landingPage": {
     "page_title": "solve-this",
     "page_description": "risolviamo ciò che è necessario",
@@ -73,7 +63,7 @@
     "contact.form_name": "Nome *",
     "contact.form_email": "E-mail *",
     "contact.form_company": "Azienda",
-    "contact.form_service": "Assistenza necessaria",
+    "contact.form_service": "Necessario servizio",
     "contact.form_message": "Descrizione del progetto *",
     "contact.form_name_placeholder": "Ada Lovelace",
     "contact.form_email_placeholder": "ada@company.ai",
@@ -93,7 +83,7 @@
     "footer.tagline": "Ingegneria dell'IA d'élite",
     "footer.copyright": "© 2025 solve.this. Tutti i diritti riservati.",
     "meta.title": "solve.this — Ingegneria dell'IA d'élite",
-    "meta.description": "solve.this — Collettivo d'élite di ingegneri AI. Progettiamo sistemi di fine-tuning LLM di livello produttivo, flussi di lavoro agentici e sistemi RAG.",
+    "meta.description": "solve.this — Collettivo di ingegneria AI d'élite. Progettiamo sistemi di fine-tuning LLM di livello produttivo, flussi di lavoro agentici e sistemi RAG.",
     "nav.services": "Fibre",
     "nav.expertise": "Competenza",
     "nav.contact": "Contatto",
@@ -120,5 +110,15 @@
     "projects.cta_github": "#ERROR!",
     "projects.cta_live": "#ERROR!",
     "projects.empty": "#ERROR!"
+  },
+  "i18n": {
+    "en-us": "English",
+    "de-de": "Deutsch",
+    "pl-pl": "Polski",
+    "fr-fr": "Français",
+    "ru-ru": "Pусский",
+    "tr-tr": "Türkçe",
+    "es-es": "Español",
+    "it-it": "Italiano"
   }
 }
